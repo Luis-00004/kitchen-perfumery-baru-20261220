@@ -6,12 +6,11 @@
 
 Bounty: https://make.fun/c/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135
 
-A Black Opium-inspired kitchen perfumery entry built on a pear-coated
-pink-pepper mechanism: the spice is stirred into the pear accord until
-glossy before it meets the heavy coffee-vanilla base, so the bright top
-lifts first instead of sinking into the drydown. The jasmine and orange
-blossom heart sits between the opening and the coffee, vanilla,
-patchouli and cedarwood base.
+A Black Opium-inspired kitchen perfumery entry with a bright pear and
+pink-pepper opening. The coffee, vanilla, jasmine, orange blossom,
+patchouli and cedarwood macerate in alcohol for 14 days, then the pear
+accord and pink pepper go in last for a final 7 days (3 weeks total),
+so the fresh opening does not fade during the long rest.
 
 ## How to run
 
